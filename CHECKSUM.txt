@@ -1,0 +1,4 @@
+c878c9811aa699224a8e275ad6669687b7635e5db42ad1b41348e2221f6d8e0f  EULA.txt
+1f2df58eaf703d2ca56e4f5fa553316832259c81bff75a71dfac3d69d1f2fbea  LossHunterAI-2.1.0.deb
+c5922db856b1b9edbd5654cdc4e352485eb85ae0a6f7a4474d82161ddd3fcf65  LossHunterAI-Setup-2.1.0.exe
+ce948e39a169ebb1dd27b1e23fcb9eb3ad14722356faa62c479a24f08290988c  LossHunterAI-certificate.cer
