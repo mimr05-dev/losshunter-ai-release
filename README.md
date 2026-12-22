@@ -7,7 +7,11 @@ This page has the compiled app, its checksum and its license. The source code is
 ## Demo video
 
 
-https://github.com/user-attachments/assets/7edb7c6d-6f81-4380-9ccf-65089a784323
+
+
+https://github.com/user-attachments/assets/3d309609-63fe-40e5-ac59-aaa8a1c0f6ad
+
+
 
 
 ## How it works
