@@ -6,6 +6,10 @@ This page has the compiled app, its checksum and its license. The source code is
 
 ## Demo video
 
+
+https://github.com/user-attachments/assets/7edb7c6d-6f81-4380-9ccf-65089a784323
+
+
 ## How it works
 
 1. A worker reports a breakdown to the Telegram bot.
